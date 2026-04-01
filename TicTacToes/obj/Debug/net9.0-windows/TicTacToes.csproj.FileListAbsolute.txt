@@ -1,0 +1,17 @@
+D:\professor aidans class\TicTacToes\TicTacToes\bin\Debug\net9.0-windows\TicTacToes.exe
+D:\professor aidans class\TicTacToes\TicTacToes\bin\Debug\net9.0-windows\TicTacToes.deps.json
+D:\professor aidans class\TicTacToes\TicTacToes\bin\Debug\net9.0-windows\TicTacToes.runtimeconfig.json
+D:\professor aidans class\TicTacToes\TicTacToes\bin\Debug\net9.0-windows\TicTacToes.dll
+D:\professor aidans class\TicTacToes\TicTacToes\bin\Debug\net9.0-windows\TicTacToes.pdb
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.Properties.Resources.resources
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.csproj.GenerateResource.cache
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.GeneratedMSBuildEditorConfig.editorconfig
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.AssemblyInfoInputs.cache
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.AssemblyInfo.cs
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.csproj.CoreCompileInputs.cache
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.dll
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\refint\TicTacToes.dll
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.pdb
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.genruntimeconfig.cache
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\ref\TicTacToes.dll
+D:\professor aidans class\TicTacToes\TicTacToes\obj\Debug\net9.0-windows\TicTacToes.Form1.resources
